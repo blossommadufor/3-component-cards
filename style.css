@@ -1,0 +1,110 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: hsl(0, 0%, 95%);
+    min-height: 100vh;
+    margin: 0%;
+    padding: 0%;
+}
+
+footer{
+    padding-top: 50px;
+}
+
+h2{
+    padding-top: 25px;
+    font-family: 'Big Shoulders Display', sans-serif;
+    text-transform: uppercase;
+    font-size: 40px;
+    margin: 0px;
+}
+
+p, button{
+    font-family: 'Lexend Deca', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    font-size: 14px;
+    padding-top: 8px;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
+button{
+    padding: 12px 20px;
+    border-radius: 20px;
+    border: none;
+    margin-top: auto;
+}
+
+.container{
+    display: flex;
+    width: 65vw;
+    height: 65vh;
+    color: white;
+}
+
+.sedans, .suv, .luxury {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    flex: 1; 
+    padding: 45px;
+
+}
+
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+}
+
+.sedans-btn{
+    color: hsl(31, 77%, 52%);
+}
+
+.suv{
+    background-color: hsl(184, 100%, 22%);
+
+}
+
+.suv-btn{
+    color: hsl(184, 100%, 22%);
+}
+
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+}
+
+.luxury-btn{
+    color: hsl(179, 100%, 13%);
+}
+
+
+
+
+/* =============MOBILE RESPONSIVENESS================ */
+
+@media (max-width: 768px) {
+  body {
+    padding: 40px 20px;     
+    height: auto;           
+    min-height: 100vh;
+  }
+
+  .container {
+    flex-direction: column; 
+    width: 100%;           
+    max-width: 330px;       
+    height: auto;          
+    border-radius: 8px;     
+    overflow: hidden;      
+  }
+
+  .sedans, .suv, .luxury {
+    padding: 40px;          
+  }
+
+
+  button {
+    margin-top: 25px;       
+  }
+}
